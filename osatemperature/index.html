@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OsaTemperature</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>OsaTemperature</h1>
+  <p class="sub">La température de tes villes, en direct.</p>
+  <form id="form">
+    <input id="q" type="text" placeholder="Ajouter une ville (ex. Lyon)" autocomplete="off" required>
+    <button>Ajouter</button>
+  </form>
+  <p id="msg" role="status"></p>
+  <section id="cities"></section>
+  <footer>Données : <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> · <button id="refresh" type="button">Actualiser</button></footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
